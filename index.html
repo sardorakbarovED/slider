@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Image Slider</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <main class="page-wrapper">
+        <section class="slider-card">
+            <div class="slider-header">
+                <h1>Responsive Image Slider</h1>
+            </div>
+
+            <div class="slider" aria-label="Image Slider">
+                <div class="slides">
+                    <article class="slide active" data-index="0">
+                        <img src="./slider.png"
+                            alt="Sunset over a lake">
+                        <div class="caption">
+                            <span>01</span>
+                            <h2>Sunset Landscape</h2>
+                            <p>Enjoy a serene view with calm water and warm sky tones.</p>
+                        </div>
+                    </article>
+                    <article class="slide" data-index="1">
+                        <img src="./slider.png"
+                            alt="Mountain biking trail">
+                        <div class="caption">
+                            <span>02</span>
+                            <h2>Mountain Adventure</h2>
+                            <p>Responsive slider images adapt perfectly across devices.</p>
+                        </div>
+                    </article>
+                    <article class="slide" data-index="2">
+                        <img src="./slider.png"
+                            alt="City skyline at twilight">
+                        <div class="caption">
+                            <span>03</span>
+                            <h2>City at Twilight</h2>
+                            <p>Modern slider style built with clean HTML, CSS, and JavaScript.</p>
+                        </div>
+                    </article>
+                </div>
+
+                <button class="slider-button prev" aria-label="Previous slide">&#10094;</button>
+                <button class="slider-button next" aria-label="Next slide">&#10095;</button>
+            </div>
+
+            <div class="slider-dots" role="tablist" aria-label="Slide navigation">
+                <button class="dot active" data-slide="0" aria-label="Go to slide 1"></button>
+                <button class="dot" data-slide="1" aria-label="Go to slide 2"></button>
+                <button class="dot" data-slide="2" aria-label="Go to slide 3"></button>
+            </div>
+        </section>
+    </main>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
